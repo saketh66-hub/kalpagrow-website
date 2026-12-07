@@ -1,0 +1,163 @@
+.brand-logo {
+  width: 45px;
+  height: 45px;
+  object-fit: contain;
+  background: #fff;
+  border: 1px solid #e3e5dc;
+  border-radius: 4px;
+}
+
+.brand-name {
+  font-size: 20px;
+}
+
+.brand-name small {
+  font-weight: 700;
+  letter-spacing: 1.55px;
+}
+
+.company-seal {
+  align-self: center;
+  border: 0;
+  padding: 0;
+  margin: 0;
+  text-align: center;
+}
+
+.company-seal img {
+  display: block;
+  width: 150px;
+  max-width: 100%;
+  height: auto;
+  margin: 0 auto 10px;
+  border: 1px solid #e5e6dc;
+  border-radius: 3px;
+}
+
+.company-seal figcaption {
+  color: #718075;
+  font: 600 9px/1.5 var(--sans);
+  letter-spacing: 0.035em;
+}
+
+.brand-footer .brand-logo {
+  width: 40px;
+  height: 40px;
+}
+
+/* Brochure-led product catalogue */
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.product-card {
+  min-height: 270px;
+  padding: 28px 29px 25px;
+  position: relative;
+  background: var(--paper);
+  border: 1px solid rgba(79, 104, 80, .13);
+}
+
+.product-card .eyebrow {
+  margin-bottom: 14px;
+  color: #778b6e;
+}
+
+.product-card h3 {
+  margin: 0 0 12px;
+  color: var(--green);
+  font: 600 23px/1.12 var(--display);
+  letter-spacing: -.055em;
+}
+
+.product-description {
+  max-width: 390px;
+  margin: 0 0 18px;
+  color: #758176;
+  font-size: 11px;
+  line-height: 1.7;
+}
+
+.product-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.product-list li {
+  padding: 7px 9px;
+  border: 1px solid #dce2d5;
+  border-radius: 2px;
+  background: #f4f5ed;
+  color: #3f5a43;
+  font-size: 10px;
+  line-height: 1;
+  font-weight: 600;
+}
+
+.product-card-accent {
+  background: #e6ebde;
+}
+
+.product-card-accent .product-list li {
+  background: #f8f8f1;
+}
+
+.product-cta {
+  display: inline-block;
+  margin-top: 17px;
+  color: var(--green);
+  font-size: 10px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.product-cta span {
+  margin-left: 9px;
+  color: #829472;
+}
+
+.solutions .note-small {
+  margin-top: 17px;
+  line-height: 1.6;
+}
+
+@media (max-width: 700px) {
+  .brand-logo {
+    width: 40px;
+    height: 40px;
+  }
+
+  .brand-name {
+    font-size: 18px;
+  }
+
+  .intro-note.company-seal {
+    grid-column: 1 / -1;
+    justify-self: center;
+    margin-top: 10px;
+  }
+
+  .company-seal img {
+    width: 135px;
+  }
+
+  .product-grid {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+
+  .product-card {
+    min-height: 0;
+    padding: 24px 22px;
+  }
+
+  .product-card h3 {
+    font-size: 21px;
+  }
+}
